@@ -25,7 +25,8 @@ all_day: false
 # Schedule page publish date (NOT talk date).
 publishDate: '2026-07-15T00:00:00Z'
 
-authors: []
+authors:
+  - Weiqiang_Liu
 tags: []
 
 # Is this a featured talk? (true/false)

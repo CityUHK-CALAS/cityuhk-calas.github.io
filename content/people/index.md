@@ -14,6 +14,7 @@ sections:
           - Team Leaders          
           - Team Advisors
           - Visiting Professors
+          - Visiting Fellows
           - Team Faculty Members
           - Affiliate Faculty Members
           - Post-doctoral Fellows

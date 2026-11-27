@@ -24,8 +24,22 @@ sections:
           <li>Current position: Postdoc </li>
           </ul>
           </details> 
+          <details>
+          <summary> <strong>Dr. Michael FUNG</strong> (2026 Postdoctoral) </summary>
+          <ul> 
+          <li>Research focus: Spatiotemporal Data Fusion, Remote Sensing, Image Processing and Enhancement </li>
+          </ul>
+          </details>
 
-       ## **PhD Awardees (24 in total)**
+       ## **PhD Awardees (25 in total)**
+       <details>
+        <summary> <strong>Dr. Zekai ZHANG (Jerry)</strong> (2026 graduate) <span>&#10132;</span> CALAS, City University of Hong Kong </summary>
+        <ul> 
+          <li>Research focus: AIoT Data Processing Method and Architecture, FPGA System Design </li>
+          <li>Current position: Post-doctoral Fellow </li>
+        </ul>
+        </details>
+
        <details>
         <summary> <strong>Dr. ZHANG Zhewen (Candice)</strong> (2026 graduate) <span>&#10132;</span> CPU Team, Huawei Hong Kong Research Center(HKRC) </summary>
         <ul> 

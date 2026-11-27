@@ -10,7 +10,7 @@ last_name: ZHANG
 superuser: False
 
 # Role/position
-role: Ph.D. Candidate
+role: Post-doctoral Fellow
 
 # Organizations/Affiliations
 organizations:
@@ -26,6 +26,9 @@ interests:
 
 education:
   courses:
+    - course: Ph.D. in Electrical Engineering
+      institution: City University of Hong Kong
+      year: 2026
     - course: BEng in Electrical Engineering
       institution: University College London
       year: 2021
@@ -59,7 +62,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - PhD Students
+  - Post-doctoral Fellows
 ---
 
-Mr. Zekai Zhang(Jerry ZHANG) received his B.Eng degree from University College London (UCL) in UK. He is a visiting student studying Electronic and Electrical Engineering since June 2021 in the CALAS group, and he is now a Ph.D. student in the Department of Electrical Engineering at the City University of Hong Kong under the supervision of Prof. Ray C. C. Cheung.
+Dr. Zekai Zhang (Jerry ZHANG) received his B.Eng. degree from University College London (UCL), UK, in 2021, and the Ph.D. degree in Electrical Engineering from City University of Hong Kong (CityUHK) in 2026, under the supervision of Prof. Ray C. C. Cheung. He first joined the CALAS group as a visiting student in June 2021, and he is now a Post-doctoral Fellow in CALAS.

@@ -51,12 +51,18 @@ For more information, visit the [EVENT website](https://...).   <!-- only if a r
 ### Photo grid (for 3 or more photos)
 
 ```html
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: stretch;">
-  <img src="featured.jpg" alt="..." style="grid-row: span 2; width: 100%; height: 100%; object-fit: contain;">
-  <img src="image1.jpg" alt="..." style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
-  <img src="image2.jpg" alt="..." style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 20px;">
+  <div style="position: relative; min-height: 200px;">
+    <img src="featured.jpg" alt="..." style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; margin: 0; object-fit: cover; object-position: center top;">
+  </div>
+  <div style="display: flex; flex-direction: column; gap: 14px;">
+    <img src="image1.jpg" alt="..." style="width: 100%; aspect-ratio: 4 / 3; margin: 0; object-fit: cover;">
+    <img src="image2.jpg" alt="..." style="width: 100%; aspect-ratio: 4 / 3; margin: 0; object-fit: cover;">
+  </div>
 </div>
 ```
+
+The large photo is absolutely positioned so its own height never sizes the grid; the right-hand stack sets the height and the large photo fills it. Don't use `grid-row: span 2` with `height: 100%` on the image itself: a portrait photo then sets the row height and spills over the text below. For 4 or more photos, use a plain 2-column grid with every image at `aspect-ratio: 4 / 3; object-fit: cover` (see `26-11-18-Prof-Wayne-Luk-Visit`).
 
 Write a meaningful `alt` text for every image.
 

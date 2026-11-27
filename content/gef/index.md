@@ -32,14 +32,15 @@ sections:
               <span style="color: #4a7dde; font-style: italic; font-weight: 700;">Exhibition &</span><br>
               <span style="color: #4a7dde; font-style: italic; font-weight: 700;">Closing Ceremony</span>
             </h2>
-            <p style="color: #333; font-size: 1.1em; line-height: 1.7; margin: 30px 0 40px 0; text-align: left;">Join us to celebrate the achievements of our EdgeAIoTM Programme students. Register now for the exhibition and closing ceremony on December 13, 2025.</p>
+            <p style="color: #333; font-size: 1.1em; line-height: 1.7; margin: 30px 0 20px 0; text-align: left;">Join us to celebrate the achievements of our Generative AI and Cybersecurity (GenAIC) Programme students on <strong>28 November 2026</strong>. Everyone is invited to drop by the exhibition anytime and join the closing ceremony.</p>
+            <p style="color: #333; font-size: 1.05em; line-height: 1.7; margin: 0 0 30px 0; text-align: left;"><strong>Project Exhibition:</strong> 10:00 AM – 5:00 PM<br>4/F, Wong's International Terrace (A), Bank of China (Hong Kong) Building, CityUHK<br><strong>Closing Ceremony:</strong> 2:00 PM – 3:00 PM<br>LT-9, 4/F, Yeung Kin Man Academic Building, CityUHK</p>
             <div>
-              <a href="https://forms.gle/AeRTrCUtF19SSMjW7" target="_blank" style="display: inline-block; background: #4a90e2; color: white; padding: 15px 40px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 1.1em; box-shadow: 0 4px 12px rgba(74,144,226,0.3);">Register Now</a>
+              <a href="https://forms.gle/9kytnZb8di3RKhSx6" target="_blank" style="display: inline-block; background: #4a90e2; color: white; padding: 15px 40px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 1.1em; box-shadow: 0 4px 12px rgba(74,144,226,0.3);">Register Now</a>
             </div>
           </div>
           <div style="display: flex; align-items: center; justify-content: center;">
-            <a href="GEF2024_Ceremony_Poster.jpeg" target="_blank">
-              <img src="GEF2024_Ceremony_Poster.jpeg" alt="2024 Closing Ceremony Poster" style="width: 100%; height: auto; max-height: 600px; object-fit: contain; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.15); cursor: pointer; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
+            <a href="GEF2026_Ceremony_Poster.jpg" target="_blank">
+              <img src="GEF2026_Ceremony_Poster.jpg" alt="GenAIC Programme Student Project Exhibition and Closing Ceremony poster, 28 November 2026" style="width: 100%; height: auto; max-height: 600px; object-fit: contain; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.15); cursor: pointer; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
             </a>
           </div>
         </div>

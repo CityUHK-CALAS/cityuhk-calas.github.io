@@ -25,7 +25,8 @@ all_day: false
 # Schedule page publish date (NOT talk date).
 publishDate: '2025-10-16T00:00:00Z'
 
-authors: []
+authors:
+  - Jiang LI
 tags: []
 
 # Is this a featured talk? (true/false)
