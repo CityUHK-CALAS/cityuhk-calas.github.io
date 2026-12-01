@@ -1,6 +1,6 @@
 ---
-title: Zhonghao Qi (Ary)
-first_name: Zhonghao
+title: Ary Qi
+first_name: Ary
 last_name: Qi
 superuser: false
 role: PhD Student
@@ -26,6 +26,6 @@ user_groups:
 
 <div style="text-align: justify">
 
-Zhonghao Qi (Ary) studied AI and interactive technology in the UK and earned a master’s degree in Mechanical and Automation Engineering from The Chinese University of Hong Kong. His research focuses on how AI agents can work together to solve complex problems and improve over time.
+Mr. Zhonghao Qi (Ary Qi) studied AI and interactive technology in the UK and earned a master’s degree in Mechanical and Automation Engineering from The Chinese University of Hong Kong. His research focuses on how AI agents can work together to solve complex problems and improve over time.
 
 </div>
