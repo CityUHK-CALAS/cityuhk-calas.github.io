@@ -51,8 +51,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
-user_groups:
-  - Undergraduate Students
+user_groups: []
 ---
 
 Khongorzul Turkhuu is a second-year Computer and Data Engineering undergraduate at City University of Hong Kong. Khongorzul will remain with the CALAS through to graduation, where she looks forward to learning FPGA development, RISC-V extensions, and hardware accelerators for cryptography.

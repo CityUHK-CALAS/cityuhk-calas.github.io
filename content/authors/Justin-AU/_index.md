@@ -51,8 +51,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
-user_groups:
-  - Undergraduate Students
+user_groups: []
 ---
 
 Mr. Justin Lik Hang AU is an undergraduate student at the City University of Hong Kong pursuing a BEng in Information Engineering.  He is particularly interested in finding efficient approaches to build and train AI models without high demand for technical skills and computation power, as well as making an IoT system run by itself in a smarter way.
