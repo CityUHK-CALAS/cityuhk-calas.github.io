@@ -1,6 +1,7 @@
 ---
 # Display name
-title: Jerry ZHANG
+title: Dr. Jerry ZHANG
+slug: jerry-zhang
 
 # Full Name (for SEO)
 first_name: Jerry ZHANG

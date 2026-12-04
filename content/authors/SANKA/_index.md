@@ -1,6 +1,7 @@
 ---
 # Display name
-title: Abdurrashid SANKA
+title: Dr. Abdurrashid SANKA
+slug: abdurrashid-sanka
 
 # Full Name (for SEO)
 first_name: Abdurrashid

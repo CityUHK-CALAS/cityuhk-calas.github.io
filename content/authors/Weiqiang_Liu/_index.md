@@ -61,7 +61,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Visiting Professors
+  - Team Mainland Collaborators
 ---
 
 Prof. Weiqiang Liu (Fellow, IEEE; Fellow, IET) received the B.Sc. degree in Information Engineering from Nanjing University of Aeronautics and Astronautics (NUAA), China, in 2006, and the Ph.D. degree in Electronic Engineering from Queen's University Belfast (QUB), UK, in 2012. In December 2013 he joined the College of Electronic and Information Engineering at NUAA, where he is currently a full Professor and the Executive Dean of the College of Integrated Circuits. He is also Director of the Key Laboratory of Aerospace Integrated Circuits and Microsystem of the Ministry of Industry and Information Technology (MIIT), China. His research interests focus on energy-efficient and secure computing circuits and systems, including approximate computing, computer arithmetic, hardware security, and VLSI design for DSP and cryptography.

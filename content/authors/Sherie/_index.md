@@ -1,6 +1,7 @@
 ---
 # Display name
-title: Sherie SHEN
+title: Dr. Sherie SHEN
+slug: sherie-shen
 
 # Full Name (for SEO)
 first_name: Sherie Shiyu

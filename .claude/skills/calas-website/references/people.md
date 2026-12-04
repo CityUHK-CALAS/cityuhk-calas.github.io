@@ -7,8 +7,8 @@ Each person is `content/authors/<Folder Name>/_index.md` plus `avatar.jpg|png|jp
 The People page (`content/people/index.md`) lists people automatically by `user_groups`, sorted by `last_name`. These are the valid groups, exactly as spelled:
 
 ```
-Team Leaders, Team Advisors, Visiting Professors, Team Faculty Members,
-Affiliate Faculty Members, Post-doctoral Fellows, PhD Students,
+Team Leaders, Team Advisors, Team Mainland Collaborators, Team Faculty Members,
+Affiliate Faculty Members, Post-doctoral Fellows, Visiting Fellows, PhD Students,
 Research Assistants, MPhil Students, MSc Students,
 Final Year Project Students, Undergraduate Students, Researchers,
 Administration, International Exchange Visitors, Summer Intern Students

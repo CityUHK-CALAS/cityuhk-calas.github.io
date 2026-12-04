@@ -13,11 +13,12 @@ sections:
       user_groups:
           - Team Leaders          
           - Team Advisors
-          - Visiting Professors
-          - Visiting Fellows
+          - Team Mainland Collaborators
           - Team Faculty Members
           - Affiliate Faculty Members
           - Post-doctoral Fellows
+          # Retained for future use; no current Visiting Fellows are displayed.
+          - Visiting Fellows
           - PhD Students
           - Research Assistants
           - MPhil Students

@@ -1,6 +1,7 @@
 ---
 # Display name
-title: Yile XING
+title: Dr. Yile XING
+slug: yile-xing
 
 # Full Name (for SEO)
 first_name: Yile

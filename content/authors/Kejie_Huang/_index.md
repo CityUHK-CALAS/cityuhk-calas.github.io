@@ -74,7 +74,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Visiting Professors
+  - Team Mainland Collaborators
 ---
 
 Prof. Kejie Huang (Senior Member, IEEE) received the Ph.D. degree from the Department of Electrical Engineering, National University of Singapore, Singapore, in 2014.,He has been a Principal Investigator with the College of Information Science and Electronic Engineering, Zhejiang University (ZJU) since 2016. Prior to joining ZJU, he spent five years in the industry including Samsung and Xilinx, two years in the Data Storage Institute, Agency for Science Technology and Research, and another three years in Singapore University of Technology and Design, Singapore. He has authored or co-authored more than 80 scientific papers in international peer-reviewed journals and conference proceedings. He holds more than 10 granted patents, and another 20 pending ones. His research interests include hardware acceleration for deep learning, architecture development for post Moore’s law era, and computer vision. He is an Associate Editor of the IEEE Transactions on Circuits and Systems II: Express Briefs, and the Reviewer of many international journals such as Nature Communications, the IEEE Transactions on Circuits and Systems I: Regular Papers, the IEEE Transactions on Very Large Scale Integration Systems, and IEEE Electron Device Letters.

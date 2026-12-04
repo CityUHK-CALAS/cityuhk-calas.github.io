@@ -1,6 +1,7 @@
 ---
 # Display name
-title: Hao YANG
+title: Dr. Hao YANG
+slug: hao-yang
 
 # Full Name (for SEO)
 first_name: Hao

@@ -1,6 +1,7 @@
 ---
 # Display name
-title: Mehdi CHOWDHURY
+title: Dr. Mehdi CHOWDHURY
+slug: mehdi-chowdhury
 
 # Full Name (for SEO)
 first_name: Mehdi
