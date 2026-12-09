@@ -60,7 +60,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Post-doctoral Fellows
+  - Visiting Fellows
 ---
 
 Dr. Jiang Li received his B.S. and Ph.D. degrees from Nanjing University of Aeronautics and Astronautics (NUAA), China. He is currently a Visiting Fellow with the CALAS research group at City University of Hong Kong.
