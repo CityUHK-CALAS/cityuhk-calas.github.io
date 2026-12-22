@@ -52,7 +52,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Melody Chung is a fifth former in Bromsgrove School. Her core academic interests are physics, mathematics, chemistry, and design & technology. Driven by a curiosity for how complex systems operate, Melody is currently expanding her focus into the field of electrical engineering. Through her internship in City U, she aims to combine her analytical skills and creative problem-solving to gain hands-on experiences and knowledge.

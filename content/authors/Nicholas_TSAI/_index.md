@@ -58,7 +58,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Nicholas Tsai is an ambitious high school student interested in SaaS, machine learning and microelectronics. As a keen entrepreneur, Nicholas wants to use the technical skills he gains in both hardware and software fields to deliver meaningful and useful products. Under the supervision of Professor Ray Cheung and UofT student Peter Hu, Nicholas has become more proficient in C and Python programming and has learnt about implementing data structures and algorithms. Nicholas has also learned the basics of Verilog and as well as how to develop and program FPGA boards.

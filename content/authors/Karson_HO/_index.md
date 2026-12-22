@@ -45,7 +45,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Karson is a Secondary 5 student from Singapore International School. He is interested in multiple fields of engineering and is currently exploring electrical engineering to expand his existing knowledge. Under the supervision of Prof. Ray C. C. Cheung and U of C student Jonathan Eng, he aims to learn more about FPGAs and how they can be used in accelerators throughout this internship.

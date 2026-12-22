@@ -47,7 +47,7 @@ Valid `user_groups` (must match exactly):
 - Researchers
 - Administration
 - International Exchange Visitors
-- Summer Intern Students
+- Intern Students
 
 ## Approach
 

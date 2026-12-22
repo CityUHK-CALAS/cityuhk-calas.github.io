@@ -51,7 +51,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Stephany Lo is an undergraduate studying Physics and Philosophy at King's College London. She is interested in quantum mechanics and its application in cryptography, the philosophy of science, and the philosophy of physics. Beyond academics, she is committed to widening participation in STEM, particularly by creating spaces where underrepresented students can engage with the subject.

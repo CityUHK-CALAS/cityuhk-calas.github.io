@@ -63,7 +63,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Audrey Yeung is a current student at Cardiff Sixth Form College as well as Stanford Online High School, after previously attending Shatin College. She has a strong interest in the field of quantum computing, and has conducted research into various topics, including Bell’s Inequality, the subject of the recent 2022 Nobel Prize. She aspires to pursue a degree in aerospace engineering or in physics, with a speciality in quantum physics. She has been interning at CityU since November, when she first began working with Professor Cheung, and has learnt from other members of staff including Dr Sanka and several PhD students.

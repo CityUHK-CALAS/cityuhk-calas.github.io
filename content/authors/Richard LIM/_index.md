@@ -48,7 +48,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Richard Lim is a student at Renaissance College Hong Kong with a strong passion for quantitative trading and research, FPGAs, high-performance computing, and artificial intelligence and machine learning.

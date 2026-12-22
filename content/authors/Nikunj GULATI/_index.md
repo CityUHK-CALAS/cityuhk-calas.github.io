@@ -46,7 +46,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Nikunj Gulati is an aspiring computer engineering student currently pursuing his secondary education at Renaissance College Hong Kong (RCHK). He is driven by a strong interest in the convergence of artificial intelligence, digital security and financial technology.

@@ -38,7 +38,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Cindy is a student at Hong Kong Baptist University Affiliated School interested in hardware-software co-design, with a particular focus on computer architecture and digital systems. During her internship at CALAS, she has been working with Xilinx Zynq FPGAs using SystemVerilog and Vivado, developing low-level hardware designs and exploring hardware acceleration. Through this hands-on experience, she aims to deepen her technical foundation in digital logic and hardware-software integration.

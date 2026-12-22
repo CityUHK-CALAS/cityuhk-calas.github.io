@@ -29,7 +29,7 @@ email: ""
 highlight_name: false
 
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Tay is a student at ESF West Island School with interests in edge AI and optimisation for energy systems. With a background in competitive programming, he has participated in HKOI and USACO. His interest in GPU- and FPGA-based hardware acceleration grew through the EdgeAIoTM GEF Programme, where his team won the championship.
