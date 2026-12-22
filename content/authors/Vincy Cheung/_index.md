@@ -54,7 +54,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Cheung Wing Chi, a high school student at Diocesan Girls’ School, aspires to pursue a career in mechanical engineering. Interned at CityU under Professor Ray Cheung, she has engaged in several projects that have deepened her understanding of the field and guided her future academic and career choices. During her internship, she has learned how to use APIs to integrate AI into automated systems, addressing various challenges. This hands-on experience has fueled her passion for mechanical engineering and her desire to make meaningful contributions to the field.

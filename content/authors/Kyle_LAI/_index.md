@@ -52,7 +52,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Kyle LAI is a High school student currently attending Sha Tin college, with a vested interest to learn more about electronics and their working principles at a fundamental level, with some understanding in programming and basic algorithm design. Over the course of his internship at CityU, under the supervision of Professor Ray C C Cheung and Jerry Zhang, he has tackled multiple programming challenges, setted up a knowledge base for an AI utilising RAG approach to use, as well as the basics in programming an FPGA board.

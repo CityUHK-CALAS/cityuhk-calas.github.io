@@ -35,7 +35,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Megan Ko is a high school student at St. Paul's Convent School with a passion for physics and robotics, which initially sparked her interest in mechanical engineering. Under the mentorship of Professor Ray Cheung, she is currently exploring electrical engineering, an experience that has inspired her to pursue the field in her future studies. Megan is currently learning to leverage Jupyter Notebooks and PYNQ-Z2 boards to develop her own independent projects.

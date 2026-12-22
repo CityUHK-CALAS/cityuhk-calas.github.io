@@ -54,7 +54,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Bosco is a student at Dulwich College. He desires to learn more about AI technology as well as the internal decision logic used. During the course of the internship at CityU, He has learnt how to use python to program recommender system through supervision of Camilla and Professor Ray Cheung. He is currently delving into the world of machine learning.

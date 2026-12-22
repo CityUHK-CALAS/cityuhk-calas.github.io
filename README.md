@@ -154,7 +154,7 @@ November 4 2026 (Wed) at 3:30 - 5:30 pm HKT
 `content/authors/<Name>/_index.md` + `avatar.jpg|png`. The People page groups members by `user_groups` and sorts them by `last_name`.
 
 Valid `user_groups` (defined in `content/people/index.md`):
-Team Leaders · Team Advisors · Visiting Professors · Team Faculty Members · Affiliate Faculty Members · Post-doctoral Fellows · PhD Students · Research Assistants · MPhil Students · MSc Students · Final Year Project Students · Undergraduate Students · Researchers · Administration · International Exchange Visitors · Summer Intern Students
+Team Leaders · Team Advisors · Visiting Professors · Team Faculty Members · Affiliate Faculty Members · Post-doctoral Fellows · PhD Students · Research Assistants · MPhil Students · MSc Students · Final Year Project Students · Undergraduate Students · Researchers · Administration · International Exchange Visitors · Intern Students
 
 ```yaml
 ---

@@ -57,7 +57,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Harman Panjeta is a high school student at King George V School. He actively pursues his own projects with the goal of bringing ideas to life and enjoys spending time creating models and systems to learn about various aspects of engineering practically. As an intern at CityU, under the supervision of Professor Ray Cheung and Jerry Zhang, he has learned how to implement AI through APIs into various problems as well as how to develop and program circuits with FPGA boards.

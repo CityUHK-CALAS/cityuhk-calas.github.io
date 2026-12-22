@@ -11,7 +11,7 @@ Team Leaders, Team Advisors, Team Mainland Collaborators, Team Faculty Members,
 Affiliate Faculty Members, Post-doctoral Fellows, Visiting Fellows, PhD Students,
 Research Assistants, MPhil Students, MSc Students,
 Final Year Project Students, Undergraduate Students, Researchers,
-Administration, International Exchange Visitors, Summer Intern Students
+Administration, International Exchange Visitors, Intern Students
 ```
 
 A new group only appears on the site if it is also added to `content/people/index.md`.

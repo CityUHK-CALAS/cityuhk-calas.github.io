@@ -45,7 +45,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Shourya (Shaun) Kataria is an academic scholar at Renaissance College Hong Kong with a strong aptitude for physics and computer science, and he aspires to work in quantitative finance in the future.

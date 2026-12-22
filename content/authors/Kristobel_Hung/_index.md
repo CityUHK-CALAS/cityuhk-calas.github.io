@@ -54,7 +54,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 As a student going into high school at International Christian School, Kristobel aspires to blend her passion for biomedicine and engineering to pursue in the future. As of now in her summer internship at CityU under Professor Ray Cheung, she has learnt to understand and program FPGA boards and is looking into the fundamentals of image and signal processing. She is keen to utilise her knowledge to contribute to society.

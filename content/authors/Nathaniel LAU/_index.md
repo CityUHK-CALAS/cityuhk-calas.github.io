@@ -38,7 +38,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Nathaniel is a Grade 10 student studying at Diocesan Boys’ School. His main interests are physics, computer science, robotics, artificial intelligence, mechanical engineering and mathematics. For his internship research, he will be focusing on hardware acceleration techniques for FFT and signal processing through a RISC-V core. He hopes to explore different fields and expand his knowledge on both the hardware and software sides of electrical engineering.

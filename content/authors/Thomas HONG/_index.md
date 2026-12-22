@@ -55,7 +55,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Thomas is a Grade 9 student from French International School. His main interests lie in electrical engineering and aerospace engineering, and he also wishes to explore additional fields while expanding his existing knowledge. Throughout this internship, he hopes to gain more experience and knowledge in electrical engineering, especially FPGAs.

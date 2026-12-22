@@ -56,7 +56,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Richard Li is a high school student at Pui Kiu College with 4 years of programming experience. He is interested in memory management and wanting to learn more about embedded systems. During his internship at CityU, he leant more about computer architecture, DMA, how memory affects the performance and security of computer systems and design efficient, secure memory allocators for software.

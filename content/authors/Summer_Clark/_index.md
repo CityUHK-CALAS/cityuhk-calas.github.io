@@ -44,7 +44,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Summer Clark is a current sixth-form student at The Kingston Academy. Her main academic interests lie in mathematics, economics, psychology, and computer science. She has been interning at CityU for a month and is developing her understanding of FPGA boards and gaining practical experience with tools such as JupyterLab and Vivado. She has also learned from several other interns and Prof. Ray C. C. Cheung. Through the internship, she hopes to strengthen her technical knowledge, improve her confidence with programming, and gain exposure to the university experience.

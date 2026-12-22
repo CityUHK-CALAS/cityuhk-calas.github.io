@@ -28,7 +28,7 @@ sections:
           - Researchers
           - Administration
           - International Exchange Visitors
-          - Summer Intern Students
+          - Intern Students
       sort_by: Params.last_name
       sort_ascending: true
     design:

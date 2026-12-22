@@ -47,7 +47,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Summer Intern Students
+  - Intern Students
 ---
 
 Jayden Leung is a Year 11 Middle Years Programme (MYP) student at Renaissance College Hong Kong. He is currently a student intern in the Department of Electrical Engineering at City University of Hong Kong, under the supervision of Prof. Ray C. C. Cheung. His interests lie in artificial intelligence, machine learning and neural networks.
