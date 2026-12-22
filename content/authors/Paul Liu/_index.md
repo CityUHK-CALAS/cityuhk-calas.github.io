@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Dr. Paul LIU  
+title: Dr. Paul LIU
 
 # Full Name (for SEO)
 first_name: Paul Tak Shing

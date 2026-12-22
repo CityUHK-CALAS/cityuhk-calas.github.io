@@ -1,10 +1,10 @@
 ---
 # Display name
-title: Lucas C CHEUNG
+title: Lucas C. CHEUNG
 
 # Full Name (for SEO)
 first_name: Lucas
-last_name: C CHEUNG
+last_name: CHEUNG
 
 # Is this the primary user of the site?
 superuser: false

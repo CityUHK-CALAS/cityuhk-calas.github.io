@@ -1,10 +1,10 @@
 ---
 # Display name
-title: Jorge Prol García
+title: Jorge PROL GARCÍA
 
 # Full Name (for SEO)
 first_name: Jorge
-last_name: Prol García
+last_name: PROL GARCÍA
 
 # Is this the primary user of the site?
 superuser: false

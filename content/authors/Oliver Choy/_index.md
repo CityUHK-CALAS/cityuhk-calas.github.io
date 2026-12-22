@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Prof. Oliver CHOY  
+title: Prof. Oliver CHOY
 
 # Full Name (for SEO)
 first_name: Oliver

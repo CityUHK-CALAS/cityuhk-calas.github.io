@@ -4,7 +4,7 @@ title: Zoe WANG
 
 # Full Name (for SEO)
 first_name: Zoe Zitong
-last_name: WANG 
+last_name: WANG
 # Is this the primary user of the site?
 superuser: False
 

@@ -1,7 +1,7 @@
 ---
-title: Ary Qi
+title: Ary QI
 first_name: Ary
-last_name: Qi
+last_name: QI
 superuser: false
 role: PhD Student
 interests:
