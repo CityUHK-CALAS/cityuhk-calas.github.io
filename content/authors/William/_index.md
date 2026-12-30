@@ -14,7 +14,7 @@ role: Research Assistant
 
 # Organizations/Affiliations
 organizations:
-  - name: City Unverisity of Hong Kong
+  - name: City University of Hong Kong
     url: 'https://www.cityu.edu.hk/'
 
 # Short bio (displayed in user profile at end of posts)
@@ -23,7 +23,7 @@ bio:
 interests:
   - RISC-V Processor Design
   - Digital IC Design
-  - Internet of Things(IoT)
+  - ASIC Physical Design
 
 education:
   courses:
@@ -31,12 +31,7 @@ education:
 
 # Social/Academic Networking
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
-#   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
-#   form "mailto:your-email@example.com" or "#contact" for contact widget.
 social:
-  # - icon: envelope
-  # icon_pack: fas
-  # link: 'mailto:hoilhuang2-c@my.cityu.edu.hk'
   - icon: github
     icon_pack: fab
     link: https://github.com/WilliamHHL
@@ -62,6 +57,12 @@ user_groups:
   - Research Assistants
 ---
 
-William is a final year undergraduate student at CityUHK, pursuing a BEng in Microelectronics Engineering. He is also an electronic engineer of the CityUHK Underwater Robotics Team, with which he has participated in multiple robotics competitions. Through this experience, he has learned valuable skills such as firmware design and hardware design (PCB), further honing his technical and teamwork abilities.
- 
-For his final year project, he is working on OpenLane 5-staged pipeline Superscalar RISC-V CPU Design. In 2024, he participated in a summer exchange program at Peking University (PKU). His interests include RISC-V processor design, IoT, and IC design.
+<div style="text-align: justify">
+
+William is a Hong Kong local student and a part-time Research Assistant at CALAS, City University of Hong Kong (CityUHK). He received his BEng in Microelectronics Engineering from CityUHK in 2026 and is currently pursuing an MSc in Integrated Circuits at the Hong Kong University of Science and Technology (HKUST).
+
+During his 2026 internship with the ECOS team at the Institute of Computing Technology, Chinese Academy of Sciences, William designed and verified an RV32IMC RISC-V microcontroller, completed its full RTL-to-GDSII implementation using open-source EDA tools, and received support from ECOS for the chip’s 55 nm tape-out.
+
+His research interests include RISC-V processor microarchitecture, memory subsystem design, and ASIC implementation.
+
+</div>
