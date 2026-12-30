@@ -37,7 +37,14 @@ jobs:
           hugo-version: ${{ env.WC_HUGO_VERSION }}
           extended: true
       - name: Install Dart Sass
-        run: sudo snap install dart-sass
+        run: |
+          curl --fail --location --silent --show-error --retry 3 \
+            --output "$RUNNER_TEMP/dart-sass.tar.gz" \
+            "https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-x64.tar.gz"
+          echo "32d2eb5b83cbc180fce9657ff3c57401a9006c59eccfe0bfdde0aa755a66d42f  $RUNNER_TEMP/dart-sass.tar.gz" | sha256sum --check -
+          tar -xzf "$RUNNER_TEMP/dart-sass.tar.gz" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/dart-sass" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/dart-sass/sass" --version
       - uses: actions/cache@v4
         with:
           path: /tmp/hugo_cache_runner/
